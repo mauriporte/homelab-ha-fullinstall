@@ -34,6 +34,8 @@ inside a Home Assistant iframe, already logged in. [`modules/dashboard-cards`](m
 modules: a card that shows a hass_ingress panel inside a dashboard (works in the mobile apps too), and your own hints
 in empty text fields. [`modules/google-maps-zones`](modules/google-maps-zones) keeps one HA zone per place saved in
 Google Maps (lists, starred, labelled), on a button in HA and daily; it runs on a desktop with Chrome or Edge.
+[`modules/phosphor-icons`](modules/phosphor-icons) adds thin line icons (Phosphor Light, `phl:`) and the
+**Line teal** theme (teal icons, orange when on).
 
 ## Install
 

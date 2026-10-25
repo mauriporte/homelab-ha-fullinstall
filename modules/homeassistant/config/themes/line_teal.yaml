@@ -1,0 +1,18 @@
+# Teal line icons with orange for "on": pairs with the Phosphor Light icons (modules/phosphor-icons).
+# Pick it in your profile (Theme) or per view. Follows HA's own light/dark mode.
+Line teal:
+  primary-color: "#1a9bb0"
+  accent-color: "#e8650a"
+  state-icon-color: "#1a9bb0"
+  state-active-color: "#e8650a"
+  state-light-active-color: "#e8650a"
+  state-switch-active-color: "#e8650a"
+  state-input_boolean-active-color: "#e8650a"
+  state-fan-active-color: "#e8650a"
+  state-media_player-active-color: "#e8650a"
+  state-cover-active-color: "#e8650a"
+  state-climate-heat-color: "#e8650a"
+  state-climate-cool-color: "#1a9bb0"
+  switch-checked-color: "#e8650a"
+  switch-checked-button-color: "#e8650a"
+  switch-checked-track-color: "#e8650a"
