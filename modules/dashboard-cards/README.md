@@ -1,8 +1,8 @@
 # Dashboard cards
 
-Two small front-end modules for Home Assistant dashboards. Copy them to `/config/www/` and add each as a dashboard
+Small front-end modules for Home Assistant dashboards. Copy them to `/config/www/` and add each as a dashboard
 resource of type *JavaScript module* (Settings → Dashboards → ⋮ → Resources), e.g. `/local/ingress-frame-card.js`.
-Neither needs a restart; reload the page (Ctrl+F5) after adding them.
+None needs a restart; reload the page (Ctrl+F5) after adding them.
 
 ## `ingress-frame-card.js`: a hass_ingress panel inside a dashboard
 
@@ -31,3 +31,19 @@ entities:
   - entity: input_text.mail_to
     placeholder: Write the recipient
 ```
+
+## `app-usage-card.js`: a per-app CPU / RAM table you can sort
+
+One row per container (or any app): name, state, CPU % and memory, taken from your sensors (e.g. Portainer or Glances).
+Click a column title to sort by it; click again to reverse. CPU and RAM sort largest first; each browser remembers the
+last order of each table.
+
+```yaml
+type: custom:app-usage-card
+sort: m                   # m = RAM (default), c = CPU, n = name, s = state
+rows:
+  - { n: Jellyfin, s: sensor.jellyfin_state, c: sensor.jellyfin_cpu_usage, m: sensor.jellyfin_memory_usage }
+  - { n: qBittorrent, s: sensor.qbittorrent_state, c: sensor.qbittorrent_cpu_usage, m: sensor.qbittorrent_memory_usage }
+```
+
+`s` shows 🟢 when its state is `running`, otherwise ⚪ and the state; `m` is read as MB.
