@@ -1,0 +1,28 @@
+{
+ "config": {
+  "step": {
+   "user": {
+    "title": "A.R.T. device",
+    "description": "Address and token from Joint Remote's settings. Leave both empty for a device that only asks (a watch or a web app).",
+    "data": {
+     "name": "Name",
+     "host": "Address (IP)",
+     "token": "Token",
+     "can_play": "Plays the assistant's answers"
+    }
+   },
+   "reconfigure": {
+    "title": "A.R.T. device",
+    "data": {
+     "host": "Address (IP)",
+     "token": "Token",
+     "can_play": "Plays the assistant's answers"
+    }
+   }
+  },
+  "abort": {
+   "already_configured": "This device is already added.",
+   "reconfigure_successful": "Saved."
+  }
+ }
+}

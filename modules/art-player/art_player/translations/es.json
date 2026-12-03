@@ -1,0 +1,28 @@
+{
+ "config": {
+  "step": {
+   "user": {
+    "title": "Dispositivo A.R.T.",
+    "description": "Dirección y token de los ajustes de Joint Remote. Déjalos vacíos para un dispositivo que solo pregunta (a watch or a web app).",
+    "data": {
+     "name": "Nombre",
+     "host": "Dirección (IP)",
+     "token": "Token",
+     "can_play": "Reproduce las respuestas del asistente"
+    }
+   },
+   "reconfigure": {
+    "title": "Dispositivo A.R.T.",
+    "data": {
+     "host": "Dirección (IP)",
+     "token": "Token",
+     "can_play": "Reproduce las respuestas del asistente"
+    }
+   }
+  },
+  "abort": {
+   "already_configured": "Este dispositivo ya está añadido.",
+   "reconfigure_successful": "Guardado."
+  }
+ }
+}

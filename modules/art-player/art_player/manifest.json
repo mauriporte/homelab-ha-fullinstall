@@ -1,0 +1,12 @@
+{
+  "domain": "art_player",
+  "name": "A.R.T. Player",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["media_source"],
+  "documentation": "https://github.com/",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "version": "0.1.1"
+}

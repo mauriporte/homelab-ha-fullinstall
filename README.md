@@ -35,7 +35,8 @@ modules: a card that shows a hass_ingress panel inside a dashboard (works in the
 in empty text fields. [`modules/google-maps-zones`](modules/google-maps-zones) keeps one HA zone per place saved in
 Google Maps (lists, starred, labelled), on a button in HA and daily; it runs on a desktop with Chrome or Edge.
 [`modules/phosphor-icons`](modules/phosphor-icons) adds thin line icons (Phosphor Light, `phl:`) and the
-**Line teal** theme (teal icons, orange when on).
+**Line teal** theme (teal icons, orange when on). [`modules/art-player`](modules/art-player) is a custom integration that makes each phone,
+tablet or watch with a voice button an HA device, with a media player for answers and clips.
 
 ## Install
 
