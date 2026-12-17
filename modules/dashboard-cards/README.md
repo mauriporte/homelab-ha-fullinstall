@@ -17,6 +17,15 @@ panel: my_terminal        # the hass_ingress panel slug
 grid_options: { columns: full, rows: 15 }
 ```
 
+Optional settings:
+
+| Option | What it does |
+|---|---|
+| `url` | Frame a plain page instead of an ingress `panel` (no session needed), e.g. `https://example.com/`. |
+| `height` | CSS height set inline on the card, e.g. `calc(100dvh - var(--header-height, 56px) - 24px)` for one screen. No card-mod needed; `dvh` falls back to `vh` on browsers without it. Use with `grid_options: { rows: auto }`. |
+| `gap` | Pixels: left/right/bottom margin, and the card grows to end that far above the window's bottom (`rows: auto`). |
+| `css` | CSS added to every page the frame loads (same origin only, e.g. a darker background). |
+
 The panel can be hidden from the sidebar (`show_in_sidebar: false`) and admin-only (`require_admin: true`). Keep in
 mind that whoever can sign in to Home Assistant then reaches the app; turn on multi-factor authentication for sensitive
 ones (a terminal, for example).
