@@ -1,0 +1,14 @@
+react:
+  fields:
+    entity_id:
+      required: true
+      selector:
+        entity:
+          integration: art_player
+          domain: media_player
+          multiple: true
+    state:
+      required: true
+      selector:
+        select:
+          options: [thinking, answering, "off"]

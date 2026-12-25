@@ -3,26 +3,49 @@
   "step": {
    "user": {
     "title": "Dispositivo A.R.T.",
-    "description": "Dirección y token de los ajustes de Joint Remote. Déjalos vacíos para un dispositivo que solo pregunta (a watch or a web app).",
+    "description": "Deja la dirección vacía para un dispositivo que solo pregunta (un reloj o una app web).",
     "data": {
      "name": "Nombre",
      "host": "Dirección (IP)",
-     "token": "Token",
      "can_play": "Reproduce las respuestas del asistente"
     }
    },
    "reconfigure": {
     "title": "Dispositivo A.R.T.",
+    "description": "Al guardar se empareja de nuevo: pulsa Permitir en el dispositivo.",
     "data": {
      "host": "Dirección (IP)",
-     "token": "Token",
      "can_play": "Reproduce las respuestas del asistente"
     }
+   },
+   "failed": {
+    "title": "Sin emparejar",
+    "description": "{device} no se ha emparejado: {error}. «not armed»: en Joint Remote › Luna y Home Assistant, pulsa «Emparejar Home Assistant de nuevo». «receiver not running»: activa el servicio de accesibilidad de Joint Remote. Envía para reintentar."
    }
+  },
+  "progress": {
+   "allow": "Pulsa **Permitir** en {device} si muestra el código **{code}** (60 s)."
   },
   "abort": {
    "already_configured": "Este dispositivo ya está añadido.",
-   "reconfigure_successful": "Guardado."
+   "reconfigure_successful": "Guardado y emparejado.",
+   "reauth_successful": "Emparejado de nuevo."
+  }
+ },
+ "services": {
+  "react": {
+   "name": "Reacción",
+   "description": "La reacción en pantalla de Joint Remote en estos dispositivos.",
+   "fields": {
+    "entity_id": {
+     "name": "Dispositivo",
+     "description": "Su reproductor «· Voz»."
+    },
+    "state": {
+     "name": "Estado",
+     "description": "thinking, answering u off."
+    }
+   }
   }
  }
 }

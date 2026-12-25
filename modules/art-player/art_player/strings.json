@@ -3,26 +3,49 @@
   "step": {
    "user": {
     "title": "A.R.T. device",
-    "description": "Address and token from Joint Remote's settings. Leave both empty for a device that only asks (a watch or a web app).",
+    "description": "Leave the address empty for a device that only asks (a watch or a web app).",
     "data": {
      "name": "Name",
      "host": "Address (IP)",
-     "token": "Token",
      "can_play": "Plays the assistant's answers"
     }
    },
    "reconfigure": {
     "title": "A.R.T. device",
+    "description": "Saving pairs again: tap Allow on the device.",
     "data": {
      "host": "Address (IP)",
-     "token": "Token",
      "can_play": "Plays the assistant's answers"
     }
+   },
+   "failed": {
+    "title": "Not paired",
+    "description": "{device} didn't pair: {error}. «not armed»: in Joint Remote › Luna and Home Assistant, tap «Pair Home Assistant again». «receiver not running»: turn on Joint Remote's accessibility service. Submit to try again."
    }
+  },
+  "progress": {
+   "allow": "Tap **Allow** on {device} if it shows code **{code}** (60 s)."
   },
   "abort": {
    "already_configured": "This device is already added.",
-   "reconfigure_successful": "Saved."
+   "reconfigure_successful": "Saved and paired.",
+   "reauth_successful": "Paired again."
+  }
+ },
+ "services": {
+  "react": {
+   "name": "Reaction",
+   "description": "Joint Remote's reaction overlay on these devices.",
+   "fields": {
+    "entity_id": {
+     "name": "Device",
+     "description": "Its «· Voz» player."
+    },
+    "state": {
+     "name": "State",
+     "description": "thinking, answering or off."
+    }
+   }
   }
  }
 }
